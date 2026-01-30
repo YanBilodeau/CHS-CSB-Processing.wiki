@@ -6,8 +6,8 @@ This project is available in multiple languages. Please choose your preferred la
 
 ---
 
-- [Français](README.fr.md)
-- [English](README.en.md)
+- [Français]()
+- [English](Documentation)
 
 ---
 
